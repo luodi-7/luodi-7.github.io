@@ -3,6 +3,8 @@ main:
     url: "/#about-me"
   - title: "Publications"
     url: "/#publications"
+  - title: "Projects"
+    url: "/#selected-projects"
   - title: "Research"
     url: "/#research-experience"
   - title: "Education"

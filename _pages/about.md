@@ -14,6 +14,8 @@ redirect_from:
 
 {% include homepage/publications.md %}
 
+{% include homepage/projects.md %}
+
 {% include homepage/research.md %}
 
 {% include homepage/education.md %}

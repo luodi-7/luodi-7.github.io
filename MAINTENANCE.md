@@ -43,3 +43,13 @@ bundle exec jekyll serve
 没有填写 Google Scholar ID 时，不加载引用数据，也不显示模板中的示例引用数。引用抓取工作流已改为手动触发。将来配置 `GOOGLE_SCHOLAR_ID` 仓库 secret 后可在 Actions 手动运行 Get Citation Data；若需要展示引用数，再设置 `google_scholar_enabled: true` 并在文案中接入相应数据。
 
 Google Analytics ID 为空时不加载统计脚本。
+
+## 论文图片和项目卡片
+
+论文区采用左图右文布局，项目区使用独立卡片，手机上自动堆叠。样式均在 `assets/css/profile.css`，不需要修改主题主样式。
+
+- 修改 `_includes/homepage/publications.md` 中的图片 `src` 可替换论文缩略图。目前使用 arXiv HTML 中的方法图在线地址；图片不可访问时展示文字摘要，仍可点击查看原文。当前环境未能下载或验证图片二进制文件，因此尚未确认该在线图片的实际加载效果。
+- 更稳定的方式是把自己的论文配图保存为 `images/humor-overview.png`，然后将 `src` 改为 `{{ "/images/humor-overview.png" | relative_url }}`。不要把参考截图中的别人的论文配图放到自己的论文条目里。
+- 论文资源按钮只展示目前已核实的 PDF、arXiv 和模型链接；有代码仓库或项目主页后可以继续添加链接。
+- `_includes/homepage/projects.md` 是项目卡片内容。当前 DI-engine 贡献范围和 Contributor 身份依据个人简历填写。
+- GitHub Stars 徽章从 shields.io 在线加载，数值随服务更新；未写死参考截图中的 30k。
