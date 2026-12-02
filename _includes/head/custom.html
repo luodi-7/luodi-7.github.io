@@ -22,4 +22,7 @@
 
 <!-- end custom head snippets -->
 
-<link rel="stylesheet" href="{{ "/assets/css/profile.css" | relative_url }}">
+<!-- Include component styles in the HTML so markup and styles update together. -->
+<style id="homepage-styles">
+{% include homepage-styles.css %}
+</style>

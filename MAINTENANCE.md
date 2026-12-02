@@ -11,7 +11,7 @@
 - `_includes/homepage/education.md`：教育经历。
 - `_includes/homepage/honors.md`：荣誉。
 - `_data/navigation.yml`：顶部导航，链接应与对应标题生成的锚点一致。
-- `images/yingyi-xue.jpg`：用户提供的原始照片；`assets/css/profile.css` 控制显示样式。
+- `images/yingyi-xue.jpg`：用户提供的原始照片；`_includes/homepage-styles.css` 控制显示样式。
 
 第一篇论文的 NeurIPS 2026 Poster 和共同一作状态按用户简历填写；arXiv 的正式标题为单数 Meme，论文和模型链接已核对。第二篇 CVPR 2027 在投稿件暂不展示，等待确认是否可以公开完整标题和作者。邮箱按简历填写，Google Scholar 暂留空。
 
@@ -46,10 +46,18 @@ Google Analytics ID 为空时不加载统计脚本。
 
 ## 论文图片和项目卡片
 
-论文区采用左图右文布局，项目区使用独立卡片，手机上自动堆叠。样式均在 `assets/css/profile.css`，不需要修改主题主样式。
+论文区采用左图右文布局，项目区使用独立卡片，手机上自动堆叠。样式均在 `_includes/homepage-styles.css`，不需要修改主题主样式。
 
 - 修改 `_includes/homepage/publications.md` 中的图片 `src` 可替换论文缩略图。目前使用 arXiv HTML 中的方法图在线地址；图片不可访问时展示文字摘要，仍可点击查看原文。当前环境未能下载或验证图片二进制文件，因此尚未确认该在线图片的实际加载效果。
 - 更稳定的方式是把自己的论文配图保存为 `images/humor-overview.png`，然后将 `src` 改为 `{{ "/images/humor-overview.png" | relative_url }}`。不要把参考截图中的别人的论文配图放到自己的论文条目里。
 - 论文资源按钮只展示目前已核实的 PDF、arXiv 和模型链接；有代码仓库或项目主页后可以继续添加链接。
 - `_includes/homepage/projects.md` 是项目卡片内容。当前 DI-engine 贡献范围和 Contributor 身份依据个人简历填写。
 - GitHub Stars 徽章从 shields.io 在线加载，数值随服务更新；未写死参考截图中的 30k。
+
+## 卡片样式未显示的修复
+
+论文使用原模板的 `paper-box`、`paper-box-image` 和 `paper-box-text` 结构，并添加响应式布局。卡片样式现在由 `_includes/head/custom.html` 内联包含 `_includes/homepage-styles.css`，与页面内容一同更新；不再请求单独的 profile.css。主样式的链接加上构建时间参数，避免更新后仍使用旧样式缓存。
+
+正文基础字号设为 16px，保持原模板的白色背景、侧栏和顶部导航。修复 About Me 标题的旧负边距定位，让锚点改用 scroll-margin-top。
+
+发布后在桌面宽度检查：论文为左图右文、标签呈胶囊状、资源链接为按钮、项目带边框和背景；在窄于 640px 的窗口检查：论文上下排列且无横向溢出。当前执行环境没有 Ruby/Bundler 或浏览器，因此静态结构检查不能代替最终浏览器验收。

@@ -11,11 +11,13 @@
   scroll-margin-top: 5rem;
 }
 
-.publication-card {
+.publication-card.paper-box {
   display: grid;
-  grid-template-columns: minmax(150px, 27%) minmax(0, 1fr);
+  grid-template-columns: minmax(180px, 34%) minmax(0, 1fr);
   gap: 1.6rem;
-  padding: 1rem 0 1.6rem;
+  align-items: start;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1.25rem 0 1.75rem;
 }
 
 .publication-thumbnail {
@@ -164,7 +166,7 @@
 }
 
 @media (max-width: 640px) {
-  .publication-card {
+  .publication-card.paper-box {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
   }
@@ -175,5 +177,58 @@
 
   .project-card {
     padding: 1rem;
+  }
+}
+
+/* The original theme constrains paper-box children; use the grid tracks here. */
+.publication-card > .paper-box-image,
+.publication-card > .paper-box-text {
+  display: block;
+  width: auto;
+  min-width: 0;
+  max-width: none;
+  padding: 0;
+  order: initial;
+}
+
+.publication-card .paper-box-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  box-shadow: none;
+}
+
+.publication-card .paper-box-image img[hidden] {
+  display: none;
+}
+
+.page__content > h2 {
+  margin: 1.8rem 0 .7rem;
+  padding-bottom: .5rem;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+
+/* Replace the template's negative-margin anchor workaround. */
+.page__content #about-me {
+  margin-top: 0;
+  scroll-margin-top: 5rem;
+}
+
+.page__content #about-me::before {
+  display: none;
+}
+
+.page__content p,
+.page__content li {
+  line-height: 1.65;
+}
+
+@media (max-width: 640px) {
+  .publication-card > .publication-visual {
+    width: 100%;
+    max-width: 360px;
   }
 }
