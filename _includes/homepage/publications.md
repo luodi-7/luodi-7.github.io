@@ -24,3 +24,21 @@
     </div>
   </div>
 </article>
+
+<article class="paper-box publication-card" aria-labelledby="reumm-title">
+  <div class="paper-box-image publication-visual">
+    <div class="publication-thumbnail">
+      <img src="{{ '/images/publications/reumm-figure2.png' | relative_url }}" alt="Figure 2: prediction objectives and Dense versus MoT parameter sharing, alongside visual conditioning with Detail Side Memory" loading="lazy" width="1486" height="656">
+    </div>
+    <span class="academic-badge">CVPR 2027 · Under Review</span>
+  </div>
+  <div class="paper-box-text publication-details">
+    <h3 id="reumm-title">Rethinking Unified Multimodal Models: Unified Prediction for Parameter Sharing and Semantically Guided Detail Retrieval</h3>
+    <p class="publication-summary">Revisits when a unified multimodal model can share Transformer computation across understanding, generation, and editing. Unified prediction supports parameter sharing, while Detail Side Memory (DSM) retrieves reconstruction details under semantic guidance without extending the backbone’s visual sequence.</p>
+    <p class="publication-authors">Quan-Sheng Zeng, Kaiwen Zhu, <strong>Yingyi Xue</strong>, Chenhao Ji, Shuo Cao, Xiaohong Liu, Qibin Hou, Yihao Liu</p>
+    <p class="publication-venue">Submitted to the IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>), 2027. <strong>Under review.</strong></p>
+    <ul class="research-tags" aria-label="Research topics">
+      <li>Unified Multimodal Models</li><li>Parameter Sharing</li><li>Image Generation &amp; Editing</li>
+    </ul>
+  </div>
+</article>

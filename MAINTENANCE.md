@@ -61,3 +61,9 @@ Google Analytics ID 为空时不加载统计脚本。
 正文基础字号设为 16px，保持原模板的白色背景、侧栏和顶部导航。修复 About Me 标题的旧负边距定位，让锚点改用 scroll-margin-top。
 
 发布后在桌面宽度检查：论文为左图右文、标签呈胶囊状、资源链接为按钮、项目带边框和背景；在窄于 640px 的窗口检查：论文上下排列且无横向溢出。当前执行环境没有 Ruby/Bundler 或浏览器，因此静态结构检查不能代替最终浏览器验收。
+
+## CVPR 在投稿件
+
+第二篇论文位于 NeurIPS 条目下，状态标注 CVPR 2027 · Under Review。标题、概要和 Figure 2 依据用户提供的 `2610_Rethinking_Unified_Multim.pdf`；该 PDF 是匿名稿，作者顺序采用用户先前提供的科研简历。用户已明确授权展示标题、作者、概要和 Figure 2。网站不包含整篇 PDF，也未添加论文、代码或项目链接。
+
+缩略图：`images/publications/reumm-figure2.png`，由 PDF 第 3 页的 Figure 2 图形区域导出，不含匿名审稿页眉、正文或图注。今后有公开链接时，可在该条目中增加资源按钮。
