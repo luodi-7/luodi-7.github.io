@@ -61,3 +61,9 @@ Google Analytics ID 为空时不加载统计脚本。
 正文基础字号设为 16px，保持原模板的白色背景、侧栏和顶部导航。修复 About Me 标题的旧负边距定位，让锚点改用 scroll-margin-top。
 
 发布后在桌面宽度检查：论文为左图右文、标签呈胶囊状、资源链接为按钮、项目带边框和背景；在窄于 640px 的窗口检查：论文上下排列且无横向溢出。当前执行环境没有 Ruby/Bundler 或浏览器，因此静态结构检查不能代替最终浏览器验收。
+
+## 搜索引擎收录
+
+页面已补充姓名、中英文描述和个人资料结构化数据；姓名别名含 YingyiXue。`jekyll-sitemap` 插件会在构建后生成 `/sitemap.xml`，`robots.txt` 声明了站点地图地址。源码修改本身不能保证收录、排名或具体时间。
+
+部署后可在 Google Search Console 添加 URL 前缀资源 `https://luodi-7.github.io/`，选择 HTML 标记验证，把其 content 值填入 `_config.yml` 的 `google_site_verification`，重新发布后验证。在网址检查中请求编入索引，并提交 `sitemap.xml`。验证需要网站所有者登录自己的 Google 账号。百度和 Bing 使用各自站长平台，Google 的提交不会代替其他引擎的提交。
