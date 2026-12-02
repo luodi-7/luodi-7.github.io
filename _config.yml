@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yingyi Xue | 薛颖怡"
-description              : "Yingyi Xue (薛颖怡), Ph.D. student at Fudan University and research intern at Shanghai AI Laboratory. Research: unified multimodal models and post-training data selection."
+description              : "Unified multimodal models and post-training data selection."
 repository               : "luodi-7/luodi-7.github.io"
 url                      : "https://luodi-7.github.io"
 baseurl                  : ""
@@ -25,7 +25,6 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Yingyi Xue 薛颖怡"
-  alternate_names  : ["Yingyi Xue", "YingyiXue", "薛颖怡"]
   avatar           : "/images/yingyi-xue.jpg"
   bio              : "Ph.D. Student · Fudan University"
   location         : "Shanghai, China"

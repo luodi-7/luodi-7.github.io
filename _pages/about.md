@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: "Yingyi Xue (薛颖怡), Ph.D. student at Fudan University and research intern at Shanghai AI Laboratory. Researching unified multimodal models and post-training data selection."
+excerpt: "Yingyi Xue — Ph.D. student at Fudan University researching unified multimodal models and post-training data selection."
 author_profile: true
 redirect_from:
   - /about/

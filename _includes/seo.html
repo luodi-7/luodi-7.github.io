@@ -15,11 +15,6 @@
   {% assign seo_description = seo_description | markdownify | strip_html | strip_newlines | escape_once %}
 {% endif %}
 
-{% if seo_description %}
-<meta name="description" content="{{ seo_description }}">
-{% endif %}
-<meta name="author" content="{{ site.author.name | escape }}">
-
 {% assign seo_author = page.author | default: page.author[0] | default: site.author[0] %}
 {% if seo_author %}
   {% if seo_author.twitter %}
@@ -76,23 +71,5 @@
 {% endif %}
 {% if site.baidu_site_verification %}
   <meta name="baidu-site-verification" content="{{ site.baidu_site_verification }}" />
-{% endif %}
-{% if page.url == '/' %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "url": {{ '/' | absolute_url | jsonify }},
-  "name": {{ site.title | jsonify }},
-  "mainEntity": {
-    "@type": "Person",
-    "name": {{ site.author.name | jsonify }},
-    "alternateName": {{ site.author.alternate_names | jsonify }},
-    "url": {{ '/' | absolute_url | jsonify }},
-    "image": {{ site.author.avatar | absolute_url | jsonify }},
-    "sameAs": [{{ 'https://github.com/' | append: site.author.github | jsonify }}]
-  }
-}
-</script>
 {% endif %}
 <!-- end SEO -->
