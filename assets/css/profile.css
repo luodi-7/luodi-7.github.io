@@ -1,0 +1,12 @@
+/* Keep the supplied portrait intact instead of the template's round avatar. */
+.author__avatar img.author__avatar {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.page__content h2,
+#about-me {
+  scroll-margin-top: 5rem;
+}

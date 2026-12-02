@@ -6,9 +6,12 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Lorem ipsum"
-description              : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. "
-repository               : "RayeRen/acad-homepage.github.io"
+title                    : "Yingyi Xue | 薛颖怡"
+description              : "Unified multimodal models and post-training data selection."
+repository               : "luodi-7/luodi-7.github.io"
+url                      : "https://luodi-7.github.io"
+baseurl                  : ""
+google_scholar_enabled   : false
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -21,14 +24,14 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Lorem ipsum"
-  avatar           : "images/android-chrome-512x512.png"
-  bio              : "Lorem ipsum College"
-  location         : "Beijing, China"
+  name             : "Yingyi Xue 薛颖怡"
+  avatar           : "/images/yingyi-xue.jpg"
+  bio              : "Ph.D. Student · Fudan University"
+  location         : "Shanghai, China"
   employer         :
   pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
-  email            : "Lorem@ipsum.com"
+  googlescholar    :
+  email            : "3245896298@qq.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -37,7 +40,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : # e.g., "github username"
+  github           : "luodi-7"
   google_plus      :
   keybase          :
   instagram        :
@@ -80,6 +83,8 @@ exclude:
   - Gruntfile.js
   - LICENSE
   - README
+  - README.md
+  - MAINTENANCE.md
   - Rakefile
   - assets/js/_main.js
   - assets/js/plugins

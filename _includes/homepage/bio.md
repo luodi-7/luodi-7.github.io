@@ -1,0 +1,3 @@
+I am a Ph.D. student in Artificial Intelligence at Fudan University and a research intern at Shanghai AI Laboratory, where I work with Yihao Liu. I received my B.Eng. in Software Engineering from Xi’an Jiaotong University in 2026.
+
+My research focuses on **unified multimodal models** and **data selection and mixture design for post-training**. I am interested in how models can share computation across visual understanding, generation, and editing, and how failure analysis can guide better training-data decisions under limited compute budgets. Previously, I worked with OpenDILab on multimodal generation and preference alignment.
